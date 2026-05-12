@@ -15,3 +15,6 @@ yang sama pada publisher dan subscriber berarti:
 - publisher dan subscriber terhubung ke message broker yang sama. keduanya menggunakan: protokol AMQP, username/password yang sama (guest), host yang sama (localhost), port yang sama (5672)
 
 Karena menggunakan broker yang sama, message yang dikirim publisher bisa diterima oleh subscriber.
+
+**Screeenshot RabbitMQ**
+![alt text](image.png)
