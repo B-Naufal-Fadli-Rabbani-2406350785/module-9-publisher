@@ -18,3 +18,6 @@ Karena menggunakan broker yang sama, message yang dikirim publisher bisa diterim
 
 **Screeenshot RabbitMQ**
 ![alt text](image.png)
+
+**Sending and processing event**
+![alt text](image-1.png)

@@ -22,7 +22,7 @@ impl MessageHandler<UserCreatedEventMessage> for UserCreatedHandler {
 
 fn main() {
     let mut p =
-CrosstownBus::new_queue_publisher("amqp://guest:guest@localhost:5672".to_owned(
+CrosstownBus::new_queue_publisher("amqp://guest:guest@host.docker.internal:5672".to_owned(
 )).unwrap();
     _ = p.publish_event("user_created".to_owned(), UserCreatedEventMessage {
 user_id: "1".to_owned(), user_name: "2406350785-Amir".to_owned() });
